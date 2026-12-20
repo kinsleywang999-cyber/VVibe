@@ -1,0 +1,27 @@
+
+/* Krystal Kat · overlap ribbon fans, shared crystal monogram back */
+.cat .forehead-star{width:14%;height:14%}
+.brand small{letter-spacing:2px;font-size:11px;text-transform:none}
+.deck,.has-results .deck{display:block;position:relative;width:100%;max-width:940px;height:540px;margin:18px auto 4px;padding:0;--fan-card:84px;--fan-step:170px}
+.deck-card,.deck-card:first-child{position:absolute;left:calc(var(--fan-i) * (100% - var(--fan-card)) / 25);top:calc(var(--fan-row) * var(--fan-step) + var(--fan-arc) + 10px);width:var(--fan-card);height:132px;aspect-ratio:auto;margin:0;padding:5px;transform:rotate(var(--fan-angle));transform-origin:center bottom;overflow:hidden;border:1px solid #c7d8f99e;border-radius:8px;background:linear-gradient(140deg,#233752,#0c172b);box-shadow:-3px 3px 10px #0007;z-index:1;gap:1px;transition:transform .22s,box-shadow .22s}
+.deck-card.hover,.deck-card:focus-visible{z-index:80;box-shadow:0 0 24px #d5d9ff60}
+.deck-card:before{inset:4px;border-color:#d3e1f24a;border-radius:5px;z-index:2;background:linear-gradient(90deg,transparent 48%,#edf4ff66 49%,transparent 51%) top center/100% 1px no-repeat}
+.back-monogram{display:block;position:relative;width:88%;aspect-ratio:1;flex:none;border-radius:5px;pointer-events:none}
+.deck-card small,.has-results .deck-card small{font:7px/1.5 Georgia,serif;letter-spacing:.4px;color:#d6e4f7;margin-top:0;white-space:nowrap}
+.back{background:linear-gradient(145deg,#263b58,#0b1527);gap:12px;padding:18px 8px}
+.back:before{inset:7px;border:1px solid #cfe0f488;border-radius:6px;box-shadow:inset 0 0 0 3px #ffffff05}
+.back:after,.oracle-back:after{content:'';position:absolute;inset:12px;border:1px solid #bad4f336;border-radius:4px;pointer-events:none}
+.back .back-monogram{width:85%;border-radius:7px}
+.back small{font:11px/1.5 Georgia,serif;letter-spacing:1px;color:#d3dff0;z-index:2}
+.oracle-back{position:relative;overflow:hidden;padding:9px 4px;gap:3px;border-color:#c7d8f99e;background:linear-gradient(145deg,#263b58,#0b1527)}
+.oracle-back small{font:8px/1.5 Georgia,serif;letter-spacing:.3px;color:#d3dff0}
+.oracle-back:before{content:'';position:absolute;inset:5px;border:1px solid #cfe0f466;border-radius:6px;pointer-events:none}.oracle-back:after{inset:9px}
+.complete .deck{display:none}
+@media(max-width:650px){.deck,.has-results .deck{--fan-card:49px;--fan-step:111px;height:360px;max-width:100%;margin-top:18px}.deck-card,.deck-card:first-child{height:79px;padding:3px;border-radius:5px;top:calc(var(--fan-row) * var(--fan-step) + var(--fan-arc) * .6 + 8px)}.deck-card:before{inset:3px;border-radius:3px}.deck-card small,.has-results .deck-card small{font-size:4px;letter-spacing:0}.back{padding:8px 4px;gap:6px}.back small{font-size:8px;letter-spacing:.1px}.oracle-back small{font-size:6px;letter-spacing:0}.oracle-back:after{inset:8px}}
+/* Crystal star card backs and KK signature */
+.brand .brand-kk{width:44px;height:44px;object-fit:contain;filter:drop-shadow(0 0 7px #c9d7ff55)}
+.back-monogram{background:url('crystal-star.svg') center/84% auto no-repeat;filter:drop-shadow(0 0 9px #d4dfff44)}
+.deck-card,.back,.oracle-back{background:radial-gradient(ellipse at 50% 42%,#32456355,transparent 68%),linear-gradient(145deg,#253750,#0b1527)}
+.photo-placeholder{line-height:2.1;text-align:center}
+#energy-status:empty,#photo-status:empty{display:none}
+
